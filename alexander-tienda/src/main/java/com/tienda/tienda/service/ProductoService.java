@@ -1,7 +1,7 @@
 package com.tienda.tienda.service;
 
-import com.tienda.domain.Producto;
-import com.tienda.repository.ProductoRepository;
+import com.tienda.tienda.domain.Producto;
+import com.tienda.tienda.repository.ProductoRepository;
 import java.io.IOException;
 import java.util.List;
 import java.util.Optional;

@@ -1,6 +1,6 @@
-package com.tienda.repository;
+package com.tienda.tienda.repository;
 
-import com.tienda.domain.Producto;
+import com.tienda.tienda.domain.Producto;
 import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
