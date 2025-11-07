@@ -12,7 +12,7 @@
 	<artifactId>tienda</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>tienda</name>
-	<description>Demo project for Spring Boot</description>
+	<description>Proyecto Trabajo en Clase</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -55,6 +55,7 @@
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+                
 	</dependencies>
 
 	<build>
